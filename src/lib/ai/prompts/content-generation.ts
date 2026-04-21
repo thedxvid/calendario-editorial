@@ -26,6 +26,7 @@ Diretrizes inegociáveis:
 Você SEMPRE responde usando a ferramenta \`emit_content\` com um objeto JSON completo.
 Nunca devolva markdown ou texto livre fora da ferramenta.
 `.trim();
+}
 
 export type GenerateKind =
   | 'full_content'

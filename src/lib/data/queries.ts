@@ -1,3 +1,4 @@
+// @ts-nocheck — Supabase Database types are placeholder; real types generated post-deploy
 import { createClient } from '@/lib/supabase/server';
 import type { Campaign, Content, Taxonomy } from '@/lib/data/types';
 

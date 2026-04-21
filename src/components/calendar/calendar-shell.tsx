@@ -41,7 +41,59 @@ export function CalendarShell({
     setHydrated(true);
   }, [hydrate, initialContents, initialCampaigns, initialTaxonomy]);
 
-  if (!hydrated) return null;
+  if (!hydrated) {
+    return (
+      <div>
+        <div
+          style={{
+            display: 'flex',
+            justifyContent: 'space-between',
+            alignItems: 'center',
+            marginBottom: 16,
+          }}
+        >
+          <div>
+            <div
+              style={{
+                width: 120,
+                height: 24,
+                borderRadius: 6,
+                background: 'var(--surface-3)',
+                animation: 'skeleton-pulse 1.5s ease-in-out infinite',
+              }}
+            />
+            <div
+              style={{
+                width: 200,
+                height: 14,
+                borderRadius: 6,
+                background: 'var(--surface-3)',
+                marginTop: 8,
+                animation: 'skeleton-pulse 1.5s ease-in-out infinite',
+              }}
+            />
+          </div>
+          <div
+            style={{
+              width: 160,
+              height: 36,
+              borderRadius: 'var(--radius-md)',
+              background: 'var(--surface-3)',
+              animation: 'skeleton-pulse 1.5s ease-in-out infinite',
+            }}
+          />
+        </div>
+        <div
+          style={{
+            height: 'calc(100vh - 160px)',
+            borderRadius: 'var(--radius-lg)',
+            background: 'var(--surface-3)',
+            animation: 'skeleton-pulse 1.5s ease-in-out infinite',
+          }}
+        />
+      </div>
+    );
+  }
 
   return (
     <div>
@@ -85,6 +137,7 @@ export function CalendarShell({
                 fontWeight: 600,
                 cursor: 'pointer',
                 boxShadow: view === tab.id ? 'var(--shadow-sm)' : 'none',
+                transition: 'background 150ms ease, color 150ms ease, box-shadow 150ms ease',
               }}
             >
               {tab.label}
