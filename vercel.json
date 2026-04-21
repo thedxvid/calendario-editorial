@@ -1,0 +1,11 @@
+{
+  "framework": "nextjs",
+  "functions": {
+    "src/app/api/ai/generate-content/route.ts": {
+      "maxDuration": 60
+    },
+    "src/app/api/ai/generate-visual/route.ts": {
+      "maxDuration": 60
+    }
+  }
+}
